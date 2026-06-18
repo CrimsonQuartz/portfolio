@@ -1,6 +1,6 @@
 +++
 date = '2026-06-17T21:36:35-05:00'
-draft = true
+draft = false
 title = 'Newpost'
 +++
 
